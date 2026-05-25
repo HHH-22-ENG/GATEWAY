@@ -1,0 +1,24 @@
+{
+    "modbus_device": "/dev/ttyS3",
+    "modbus_baud": 9600,
+    "modbus_slave": 1,
+    "modbus_gpio": 17,
+    "modbus_interval_ms": 2000,
+
+    "can_interface": "can0",
+    "can_bitrate": 500000,
+
+    "tcp_port": 8080,
+
+    "mqtt_broker": "broker.emqx.io",
+    "mqtt_port": 1883,
+    "mqtt_topic": "rk3566/gateway/data",
+    "mqtt_client_id": "rk3566_gateway",
+    "mqtt_interval_ms": 10000,
+
+    "log_file": "/tmp/gateway.log",
+    "log_level": 1,
+    "log_max_size": 2097152,
+
+    "db_path": "gateway.db"
+}

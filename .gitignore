@@ -1,0 +1,12 @@
+# 编译产物
+gateway/gateway
+gateway/obj/
+gateway/*.o
+
+# 运行时生成
+gateway/gateway.db
+*.log
+
+# OS 文件
+Thumbs.db
+.DS_Store
